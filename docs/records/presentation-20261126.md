@@ -5,6 +5,7 @@
 
 - 발표자: 여는 말 · 발표 2 · 마무리 · 질의응답 eple, 발표 1 sorek-charlie, 발표 3 skygaul, 발표 4 jkspawn
 - 발표 자료: pptx v4 34장. 시연은 녹화 영상(15번)으로 했다. 원고(html · pptx 생성 원본)는 작업 공간의 [presentation/packflow-presentation-v4.md](https://github.com/eple-lab/pack-flow-workspace/blob/main/presentation/packflow-presentation-v4.md)
+- 시연 영상: [video/pack-flow-demo.mp4](video/pack-flow-demo.mp4) (2분 14초, skygaul 녹화 · 편집, 촬영 순서와 대본은 eple). 11/29 사후 추가 — 블로그 회고에서 재생하려고 공개 저장소에 둔다
 
 > 작업 공간 안내: 프로젝트 문서용 작업 공간(배포 코드와 분리)을 따로 만들어 발표 자료 · 관리 문서를 저장했습니다. 문서 위주라 비공개 저장소로 두었고, 열람을 원하시면 팀원과 협의해 열어 드리겠습니다.
 
